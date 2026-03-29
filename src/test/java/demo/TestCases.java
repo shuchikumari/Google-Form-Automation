@@ -13,6 +13,7 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 
 import com.google.common.annotations.VisibleForTesting;
 import org.testng.annotations.BeforeTest;
+import org.testng.Assert;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.Test;
 
@@ -85,7 +86,7 @@ public class TestCases {
         Wrappers.radiobutton(driver, "0 - 2");
 
         // Select Skills
-        Thread.sleep(1000);
+        
         Wrappers.checkBoxButton(driver, "Java");
         Wrappers.checkBoxButton(driver, "Selenium");
         Wrappers.checkBoxButton(driver, "TestNG");
@@ -125,7 +126,7 @@ public class TestCases {
         // Successful Message
 
         WebElement successfulMessaElement = driver.findElement(By.xpath("//div[contains(@class, 'vHW8K')]"));
-        System.out.println(successfulMessaElement.getText());
+        Assert.assertEquals("Thanks for your response, Automation Wizard!",successfulMessaElement.getText());
 
     }
 
