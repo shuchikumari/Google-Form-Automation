@@ -71,6 +71,7 @@ public class TestCases {
         wait.until(ExpectedConditions.elementToBeClickable(nameInputBox));
 
         Wrappers.enterText(nameInputBox, "Crio Learner");
+        System.out.println("Crio Learner");
 
 
         // Enter Practicing Automation
@@ -80,22 +81,27 @@ public class TestCases {
         String epochTimeString = Wrappers.getEpochTime();
 
         Wrappers.enterText(practicingAutomationTextBox, practicingAutomationText + "" + epochTimeString);
+         System.out.println("I want to be the best QA Engineer!"+ epochTimeString);
 
         // Select Years of Experience
 
         Wrappers.radiobutton(driver, "0 - 2");
+        System.out.println("Have an experience of 0-2 years");
 
         // Select Skills
         
         Wrappers.checkBoxButton(driver, "Java");
         Wrappers.checkBoxButton(driver, "Selenium");
         Wrappers.checkBoxButton(driver, "TestNG");
+        System.out.println("Have skills with Java,Selenium and TestNG");
 
         // Select How to be Addressed
         
         WebElement dropDownArrow = driver.findElement(By.xpath("//div[contains(@class,'DEh1R')]"));
         Wrappers.clickOnElement(driver, dropDownArrow);
         Wrappers.dropdown(driver, "Ms");
+        
+
        
         
 
