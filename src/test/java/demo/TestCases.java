@@ -64,7 +64,7 @@ public class TestCases {
     }
 
     @Test
-    public void testcase01() throws InterruptedException {
+    public void testCase01() throws InterruptedException {
 
         // Enter Name
         WebElement nameInputBox = driver.findElement(By.xpath("//div[contains(@class,'k3kHxc')]//input"));
