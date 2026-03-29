@@ -1,0 +1,199 @@
+#
+# There is insufficient memory for the Java Runtime Environment to continue.
+# Native memory allocation (malloc) failed to allocate 524288 bytes for AllocateHeap
+# Possible reasons:
+#   The system is out of physical RAM or swap space
+#   The process is running with CompressedOops enabled, and the Java Heap may be blocking the growth of the native heap
+# Possible solutions:
+#   Reduce memory load on the system
+#   Increase physical memory or swap space
+#   Check if swap backing store is full
+#   Decrease Java heap size (-Xmx/-Xms)
+#   Decrease number of Java threads
+#   Decrease Java thread stack sizes (-Xss)
+#   Set larger code cache with -XX:ReservedCodeCacheSize=
+#   JVM is running with Unscaled Compressed Oops mode in which the Java heap is
+#     placed in the first 4GB address space. The Java Heap base address is the
+#     maximum limit for the native heap growth. Please use -XX:HeapBaseMinAddress
+#     to set the Java Heap base and to place the Java Heap above 4GB virtual address.
+# This output file may be truncated or incomplete.
+#
+#  Out of Memory Error (t:/workspace/open/src/hotspot/share/memory/allocation.cpp:46), pid=3244, tid=17016
+#
+# JRE version:  (11.0.2+9) (build )
+# Java VM: OpenJDK 64-Bit Server VM (11.0.2+9, mixed mode, tiered, compressed oops, g1 gc, windows-amd64)
+# No core dump will be written. Minidumps are not enabled by default on client versions of Windows
+#
+
+---------------  S U M M A R Y ------------
+
+Command Line: -Dorg.gradle.internal.worker.tmpdir=C:\Users\shuch\kumarishuchi29-ME_QA_XGOOGLE_FORM\build\tmp\test\work -Dorg.gradle.native=false -Xmx512m -Dfile.encoding=windows-1252 -Duser.country=IN -Duser.language=en -Duser.variant -ea worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 13'
+
+Host: 12th Gen Intel(R) Core(TM) i5-1235U, 12 cores, 15G,  Windows 10 , 64 bit Build 26100 (10.0.26100.7920)
+Time: Sat Mar 28 19:01:38 2026 India Standard Time elapsed time: 0 seconds (0d 0h 0m 0s)
+
+---------------  T H R E A D  ---------------
+
+Current thread (0x0000016b3c4fe000):  JavaThread "Unknown thread" [_thread_in_vm, id=17016, stack(0x0000005760700000,0x0000005760800000)]
+
+Stack: [0x0000005760700000,0x0000005760800000]
+Native frames: (J=compiled Java code, j=interpreted, Vv=VM code, C=native code)
+V  [jvm.dll+0x63489a]
+V  [jvm.dll+0x771f9f]
+V  [jvm.dll+0x773648]
+V  [jvm.dll+0x773d03]
+V  [jvm.dll+0x25eba8]
+V  [jvm.dll+0xb9bf4]
+V  [jvm.dll+0x6c99af]
+V  [jvm.dll+0x6c9947]
+V  [jvm.dll+0x6c9aba]
+V  [jvm.dll+0x74a922]
+V  [jvm.dll+0x74ce7e]
+V  [jvm.dll+0x372609]
+V  [jvm.dll+0x731b69]
+V  [jvm.dll+0x3e1bad]
+V  [jvm.dll+0x3e3e81]
+C  [java.exe+0x3607]
+C  [java.exe+0x1746c]
+C  [KERNEL32.DLL+0x2e8d7]
+C  [ntdll.dll+0x8c48c]
+
+
+---------------  P R O C E S S  ---------------
+
+Threads class SMR info:
+_java_thread_list=0x0000016b3a1bb110, length=0, elements={
+}
+
+Java Threads: ( => current thread )
+
+Other Threads:
+  0x0000016b3c515800 GCTaskThread "GC Thread#0" [stack: 0x0000005760800000,0x0000005760900000] [id=28164]
+  0x0000016b3c526000 ConcurrentGCThread "G1 Main Marker" [stack: 0x0000005760900000,0x0000005760a00000] [id=3296]
+  0x0000016b3c528000 ConcurrentGCThread "G1 Conc#0" [stack: 0x0000005760a00000,0x0000005760b00000] [id=12252]
+  0x0000016b3c5ce800 ConcurrentGCThread "G1 Refine#0" [stack: 0x0000005760b00000,0x0000005760c00000] [id=11888]
+  0x0000016b57b82800 ConcurrentGCThread "G1 Young RemSet Sampling" [stack: 0x0000005760c00000,0x0000005760d00000] [id=4412]
+
+=>0x0000016b3c4fe000 (exited) JavaThread "Unknown thread" [_thread_in_vm, id=17016, stack(0x0000005760700000,0x0000005760800000)]
+
+Threads with active compile tasks:
+
+VM state:not at safepoint (not fully initialized)
+
+VM Mutex/Monitor currently owned by a thread: None
+
+Heap address: 0x00000000e0000000, size: 512 MB, Compressed Oops mode: 32-bit
+Narrow klass base: 0x0000000000000000, Narrow klass shift: 3
+Compressed class space size: 1073741824 Address: 0x0000000100000000
+
+GC Heap History (0 events):
+No events
+
+Deoptimization events (0 events):
+No events
+
+Classes redefined (0 events):
+No events
+
+Internal exceptions (0 events):
+No events
+
+Events (0 events):
+No events
+
+
+Dynamic libraries:
+0x00007ff72d400000 - 0x00007ff72d445000 	C:\Users\shuch\scoop\apps\openjdk11\current\bin\java.exe
+0x00007ff8093c0000 - 0x00007ff809627000 	C:\WINDOWS\SYSTEM32\ntdll.dll
+0x00007ff807420000 - 0x00007ff8074e9000 	C:\WINDOWS\System32\KERNEL32.DLL
+0x00007ff8067c0000 - 0x00007ff806bb1000 	C:\WINDOWS\System32\KERNELBASE.dll
+0x00007ff8087a0000 - 0x00007ff808965000 	C:\WINDOWS\System32\USER32.dll
+0x00007ff805d30000 - 0x00007ff805d57000 	C:\WINDOWS\System32\win32u.dll
+0x00007ff807bf0000 - 0x00007ff807c1b000 	C:\WINDOWS\System32\GDI32.dll
+0x00007ff805d60000 - 0x00007ff805e8b000 	C:\WINDOWS\System32\gdi32full.dll
+0x00007ff806de0000 - 0x00007ff806e83000 	C:\WINDOWS\System32\msvcp_win.dll
+0x00007ff807010000 - 0x00007ff80715b000 	C:\WINDOWS\System32\ucrtbase.dll
+0x00007fffe8c70000 - 0x00007fffe8f03000 	C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8037_none_3e092faae333b53b\COMCTL32.dll
+0x00007ff808e00000 - 0x00007ff808ea9000 	C:\WINDOWS\System32\msvcrt.dll
+0x00007ff807560000 - 0x00007ff807591000 	C:\WINDOWS\System32\IMM32.DLL
+0x00007fffefba0000 - 0x00007fffefbb6000 	C:\Users\shuch\scoop\apps\openjdk11\current\bin\vcruntime140.dll
+0x00007fff86b30000 - 0x00007fff86bda000 	C:\Users\shuch\scoop\apps\openjdk11\current\bin\msvcp140.dll
+0x00007fff287f0000 - 0x00007fff29313000 	C:\Users\shuch\scoop\apps\openjdk11\current\bin\server\jvm.dll
+0x00007ff8086d0000 - 0x00007ff80878b000 	C:\WINDOWS\System32\ADVAPI32.dll
+0x00007ff8092d0000 - 0x00007ff809377000 	C:\WINDOWS\System32\sechost.dll
+0x00007ff807a40000 - 0x00007ff807b58000 	C:\WINDOWS\System32\RPCRT4.dll
+0x00007ff808df0000 - 0x00007ff808df8000 	C:\WINDOWS\System32\PSAPI.DLL
+0x00007fffea6d0000 - 0x00007fffea6da000 	C:\WINDOWS\SYSTEM32\WSOCK32.dll
+0x00007ff809240000 - 0x00007ff8092b4000 	C:\WINDOWS\System32\WS2_32.dll
+0x00007ff802d40000 - 0x00007ff802d75000 	C:\WINDOWS\SYSTEM32\WINMM.dll
+0x00007fffe98c0000 - 0x00007fffe98cb000 	C:\WINDOWS\SYSTEM32\VERSION.dll
+0x00007ff804a30000 - 0x00007ff804a4b000 	C:\WINDOWS\SYSTEM32\kernel.appcore.dll
+0x00007fffef8a0000 - 0x00007fffef8b1000 	C:\Users\shuch\scoop\apps\openjdk11\current\bin\verify.dll
+0x00007ff803c90000 - 0x00007ff803ed2000 	C:\WINDOWS\SYSTEM32\DBGHELP.DLL
+0x00007ff808eb0000 - 0x00007ff809232000 	C:\WINDOWS\System32\combase.dll
+0x00007ff808390000 - 0x00007ff808467000 	C:\WINDOWS\System32\OLEAUT32.dll
+0x00007ff8009e0000 - 0x00007ff800a1b000 	C:\WINDOWS\SYSTEM32\dbgcore.DLL
+0x00007ff806d30000 - 0x00007ff806dd5000 	C:\WINDOWS\System32\bcryptPrimitives.dll
+0x00007fffea530000 - 0x00007fffea558000 	C:\Users\shuch\scoop\apps\openjdk11\current\bin\java.dll
+0x00007fffeeaf0000 - 0x00007fffeeb06000 	C:\Users\shuch\scoop\apps\openjdk11\current\bin\zip.dll
+0x00007fffef9b0000 - 0x00007fffef9ba000 	C:\Users\shuch\scoop\apps\openjdk11\current\bin\jimage.dll
+
+dbghelp: loaded successfully - version: 4.0.5 - missing functions: none
+symbol engine: initialized successfully - sym options: 0x614 - pdb path: .;C:\Users\shuch\scoop\apps\openjdk11\current\bin;C:\WINDOWS\SYSTEM32;C:\WINDOWS\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.26100.8037_none_3e092faae333b53b;C:\Users\shuch\scoop\apps\openjdk11\current\bin\server
+
+VM Arguments:
+jvm_args: -Dorg.gradle.internal.worker.tmpdir=C:\Users\shuch\kumarishuchi29-ME_QA_XGOOGLE_FORM\build\tmp\test\work -Dorg.gradle.native=false -Xmx512m -Dfile.encoding=windows-1252 -Duser.country=IN -Duser.language=en -Duser.variant -ea 
+java_command: worker.org.gradle.process.internal.worker.GradleWorkerMain 'Gradle Test Executor 13'
+java_class_path (initial): C:\\Users\\shuch\\.gradle\\caches\\7.5.1\\workerMain\\gradle-worker.jar;C:\\Users\\shuch\\kumarishuchi29-ME_QA_XGOOGLE_FORM\\build\\classes\\java\\test;C:\\Users\\shuch\\kumarishuchi29-ME_QA_XGOOGLE_FORM\\build\\resources\\test;C:\\Users\\shuch\\kumarishuchi29-ME_QA_XGOOGLE_FORM\\build\\classes\\java\\main;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.seleniumhq.selenium\\selenium-java\\4.21.0\\2cc38c8dbef9d6e8774f05c2d2e8088180858ed4\\selenium-java-4.21.0.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.apache.poi\\poi-ooxml\\4.1.2\\87d9a22aa9a7dd26e80c360e709f7ee02e32ab3b\\poi-ooxml-4.1.2.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.testng\\testng\\6.9.10\\6feb3e964aeb7097aff30c372aac3ec0f8d87ede\\testng-6.9.10.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.seleniumhq.selenium\\selenium-chrome-driver\\4.21.0\\bbd1b1defdf733cfc6bcf7eb8f04ef6752dfaf12\\selenium-chrome-driver-4.21.0.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.seleniumhq.selenium\\selenium-devtools-v123\\4.21.0\\6ba3119793824efc0819cc648a56251ea2a4c886\\selenium-devtools-v123-4.21.0.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.seleniumhq.selenium\\selenium-devtools-v124\\4.21.0\\b29f46d95d8ddec0bf97343a0124dd47e3cbf14\\selenium-devtools-v124-4.21.0.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.seleniumhq.selenium\\selenium-devtools-v125\\4.21.0\\e4972154992319d39384bb85e69264ee6312cec0\\selenium-devtools-v125-4.21.0.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.seleniumhq.selenium\\selenium-firefox-driver\\4.21.0\\a8e4723fbfb9a7592f11fb6b378b516805739eda\\selenium-firefox-driver-4.21.0.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.1\\org.seleniumhq.selenium\\selenium-devtools-v85\\4.21.0\\c7c4f2166933c72e7b2f8e855ac4b6875521bd2e\\selenium-devtools-v85-4.21.0.jar;C:\\Users\\shuch\\.gradle\\caches\\modules-2\\files-2.
+Launcher Type: SUN_STANDARD
+
+[Global flags]
+     intx CICompilerCount                          = 4                                         {product} {ergonomic}
+     uint ConcGCThreads                            = 3                                         {product} {ergonomic}
+     uint G1ConcRefinementThreads                  = 10                                        {product} {ergonomic}
+   size_t G1HeapRegionSize                         = 1048576                                   {product} {ergonomic}
+    uintx GCDrainStackTargetSize                   = 64                                        {product} {ergonomic}
+   size_t InitialHeapSize                          = 264241152                                 {product} {ergonomic}
+   size_t MarkStackSize                            = 4194304                                   {product} {ergonomic}
+   size_t MaxHeapSize                              = 536870912                                 {product} {command line}
+   size_t MaxNewSize                               = 321912832                                 {product} {ergonomic}
+   size_t MinHeapDeltaBytes                        = 1048576                                   {product} {ergonomic}
+    uintx NonNMethodCodeHeapSize                   = 5835340                                {pd product} {ergonomic}
+    uintx NonProfiledCodeHeapSize                  = 122911450                              {pd product} {ergonomic}
+    uintx ProfiledCodeHeapSize                     = 122911450                              {pd product} {ergonomic}
+    uintx ReservedCodeCacheSize                    = 251658240                              {pd product} {ergonomic}
+     bool SegmentedCodeCache                       = true                                      {product} {ergonomic}
+     bool UseCompressedClassPointers               = true                                 {lp64_product} {ergonomic}
+     bool UseCompressedOops                        = true                                 {lp64_product} {ergonomic}
+     bool UseG1GC                                  = true                                      {product} {ergonomic}
+     bool UseLargePagesIndividualAllocation        = false                                  {pd product} {ergonomic}
+
+Logging:
+Log output configuration:
+ #0: stdout all=warning uptime,level,tags
+ #1: stderr all=off uptime,level,tags
+
+Environment Variables:
+JAVA_HOME=C:\Users\shuch\scoop\apps\openjdk11\current
+CLASSPATH=C:\Users\shuch\kumarishuchi29-ME_QA_XGOOGLE_FORM\\gradle\wrapper\gradle-wrapper.jar
+PATH=c:\Users\shuch\scoop\apps\vscode\1.111.0\data\user-data\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\shuch\scoop\apps\vscode\1.111.0\data\user-data\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\shuch\scoop\apps\vscode\current\bin;C:\Users\shuch\scoop\apps\python\current\Scripts;C:\Users\shuch\scoop\apps\python\current;C:\Users\shuch\scoop\apps\openjdk11\current\bin;C:\Users\shuch\scoop\shims;C:\Users\shuch\AppData\Local\Microsoft\WindowsApps;C:\Users\shuch\.lmstudio\bin;c:\Users\shuch\scoop\apps\vscode\1.111.0\data\extensions\vscjava.vscode-java-debug-0.58.5\bundled\scripts\noConfigScripts
+USERNAME=shuch
+OS=Windows_NT
+PROCESSOR_IDENTIFIER=Intel64 Family 6 Model 154 Stepping 4, GenuineIntel
+
+
+
+---------------  S Y S T E M  ---------------
+
+OS: Windows 10 , 64 bit Build 26100 (10.0.26100.7920)
+
+CPU:total 12 (initial active 12) (6 cores per cpu, 2 threads per core) family 6 model 154 stepping 4, cmov, cx8, fxsr, mmx, sse, sse2, sse3, ssse3, sse4.1, sse4.2, popcnt, avx, avx2, aes, clmul, erms, 3dnowpref, lzcnt, ht, tsc, tscinvbit, bmi1, bmi2, adx, sha, fma
+
+Memory: 4k page, system-wide physical 16068M (815M free)
+TotalPageFile size 32743M (AvailPageFile size 1M)
+current process WorkingSet (physical memory assigned to process): 23M, peak: 23M
+current process commit charge ("private bytes"): 327M, peak: 327M
+
+vm_info: OpenJDK 64-Bit Server VM (11.0.2+9) for windows-amd64 JRE (11.0.2+9), built on Jan 18 2019 05:23:22 by "mach5one" with MS VC++ 15.5 (VS2017)
+
+END.
